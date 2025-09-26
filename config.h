@@ -70,6 +70,6 @@ static const struct arg args[] = {
 	{ cpu_perc, "[CPU %s%%]", NULL    },
 	{ ram_perc, "[RAM %s%%]", NULL    },
 	/* { wifi_perc, "[NET %s%%]", "wlp4s0"    }, */
-	{ disk_perc, "[HD %s%%]", "/"    },
+	{ disk_perc, "[HD %s%%]", "/home"    },
 	{ datetime, "[%s]", "%b %d %a %T" },
 	};
